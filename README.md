@@ -24,3 +24,6 @@ python -c 'import torch; print("PyTorch:", torch.__version__)'
 ```
 
 Open `check.ipynb`, select the `ai-experience_v1_0` kernel, and run all cells.
+
+
+NVIDIA code: https://github.com/JACantoral/OracleAIExperience
